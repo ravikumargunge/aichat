@@ -1,0 +1,120 @@
+.user-message[b-sf1trvfnmm] {
+    background: rgb(182 215 232);
+    align-self: flex-end;
+    min-width: 25%;
+    max-width: calc(100% - 5rem);
+    padding: 0.5rem 1.25rem;
+    border-radius: 0.25rem; 
+    color: #1F2937; 
+    white-space: pre-wrap; 
+}
+
+.assistant-message[b-sf1trvfnmm], .assistant-search[b-sf1trvfnmm] {
+    display: grid;
+    grid-template-rows: min-content;
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 0.25rem; 
+}
+
+.assistant-message-header[b-sf1trvfnmm] {
+    font-weight: 600;
+}
+
+.assistant-message-text[b-sf1trvfnmm] {
+    grid-column-start: 2;
+}
+
+.assistant-message-icon[b-sf1trvfnmm] {
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    border-radius: 9999px; 
+    width: 1.5rem; 
+    height: 1.5rem; 
+    color: #ffffff; 
+    background: #9b72ce;
+}
+
+    .assistant-message-icon svg[b-sf1trvfnmm] {
+        width: 1rem; 
+        height: 1rem; 
+    }
+
+.assistant-search[b-sf1trvfnmm] {
+    font-size: 0.875rem;
+    line-height: 1.25rem; 
+}
+
+.assistant-search-icon[b-sf1trvfnmm] {
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    width: 1.5rem; 
+    height: 1.5rem; 
+}
+
+    .assistant-search-icon svg[b-sf1trvfnmm] {
+        width: 1rem; 
+        height: 1rem; 
+    }
+
+.assistant-search-content[b-sf1trvfnmm] {
+    align-content: center;
+}
+
+.assistant-search-phrase[b-sf1trvfnmm] {
+    font-weight: 600;
+}
+
+/* Default styling for markdown-formatted assistant messages */
+[b-sf1trvfnmm] ul {
+    list-style-type: disc;
+    margin-left: 1.5rem;
+}
+
+[b-sf1trvfnmm] ol {
+    list-style-type: decimal;
+    margin-left: 1.5rem;
+}
+
+[b-sf1trvfnmm] li {
+    margin: 0.5rem 0;
+}
+
+[b-sf1trvfnmm] strong {
+    font-weight: 600;
+}
+
+[b-sf1trvfnmm] h3 {
+    margin: 1rem 0;
+    font-weight: 600;
+}
+
+[b-sf1trvfnmm] p + p {
+    margin-top: 1rem;
+}
+
+[b-sf1trvfnmm] table {
+    margin: 1rem 0;
+}
+
+[b-sf1trvfnmm] th {
+    text-align: left;
+    border-bottom: 1px solid silver;
+}
+
+[b-sf1trvfnmm] th, [b-sf1trvfnmm] td {
+    padding: 0.1rem 0.5rem;
+}
+
+[b-sf1trvfnmm] th, [b-sf1trvfnmm] tr:nth-child(even) {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+[b-sf1trvfnmm] pre > code {
+    background-color: white;
+    display: block;
+    padding: 0.5rem 1rem;
+    margin: 1rem 0;
+    overflow-x: auto;
+}

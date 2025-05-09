@@ -1,0 +1,96 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.AppHost/ChatApp.AppHost.csproj": {}
+  },
+  "projects": {
+    "/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.AppHost/ChatApp.AppHost.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.AppHost/ChatApp.AppHost.csproj",
+        "projectName": "ChatApp.AppHost",
+        "projectPath": "/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.AppHost/ChatApp.AppHost.csproj",
+        "packagesPath": "/Users/ravikumargunge/.nuget/packages/",
+        "outputPath": "/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.AppHost/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/ravikumargunge/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "all"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Aspire.Dashboard.Sdk.osx-arm64": {
+              "target": "Package",
+              "version": "[9.2.1, )",
+              "autoReferenced": true
+            },
+            "Aspire.Hosting.AppHost": {
+              "target": "Package",
+              "version": "[9.2.1, )"
+            },
+            "Aspire.Hosting.Orchestration.osx-arm64": {
+              "target": "Package",
+              "version": "[9.2.1, )",
+              "autoReferenced": true
+            },
+            "Aspire.Hosting.Qdrant": {
+              "target": "Package",
+              "version": "[9.2.1, )"
+            },
+            "CommunityToolkit.Aspire.Hosting.Ollama": {
+              "target": "Package",
+              "version": "[9.4.1-beta.277, )"
+            },
+            "CommunityToolkit.Aspire.Hosting.Sqlite": {
+              "target": "Package",
+              "version": "[9.4.1-beta.277, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.100/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

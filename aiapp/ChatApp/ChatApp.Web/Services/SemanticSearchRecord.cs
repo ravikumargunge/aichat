@@ -1,0 +1,21 @@
+﻿using Microsoft.Extensions.VectorData;
+
+namespace ChatApp.Web.Services;
+
+public class SemanticSearchRecord
+{
+    [VectorStoreRecordKey]
+    public required Guid Key { get; set; }
+
+    [VectorStoreRecordData(IsFilterable = true)]
+    public required string FileName { get; set; }
+
+    [VectorStoreRecordData]
+    public int PageNumber { get; set; }
+
+    [VectorStoreRecordData]
+    public required string Text { get; set; }
+
+    [VectorStoreRecordVector(384, DistanceFunction.CosineSimilarity)] // 384 is the default vector size for the all-minilm embedding model
+    public ReadOnlyMemory<float> Vector { get; set; }
+}

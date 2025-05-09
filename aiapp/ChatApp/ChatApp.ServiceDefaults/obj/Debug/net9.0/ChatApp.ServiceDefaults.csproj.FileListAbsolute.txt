@@ -1,0 +1,12 @@
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/bin/Debug/net9.0/ChatApp.ServiceDefaults.deps.json
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/bin/Debug/net9.0/ChatApp.ServiceDefaults.dll
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/bin/Debug/net9.0/ChatApp.ServiceDefaults.pdb
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/obj/Debug/net9.0/ChatApp.ServiceDefaults.csproj.AssemblyReference.cache
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/obj/Debug/net9.0/ChatApp.ServiceDefaults.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/obj/Debug/net9.0/ChatApp.ServiceDefaults.AssemblyInfoInputs.cache
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/obj/Debug/net9.0/ChatApp.ServiceDefaults.AssemblyInfo.cs
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/obj/Debug/net9.0/ChatApp.ServiceDefaults.csproj.CoreCompileInputs.cache
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/obj/Debug/net9.0/ChatApp.ServiceDefaults.dll
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/obj/Debug/net9.0/refint/ChatApp.ServiceDefaults.dll
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/obj/Debug/net9.0/ChatApp.ServiceDefaults.pdb
+/Users/ravikumargunge/Desktop/aiapp/ChatApp/ChatApp.ServiceDefaults/obj/Debug/net9.0/ref/ChatApp.ServiceDefaults.dll

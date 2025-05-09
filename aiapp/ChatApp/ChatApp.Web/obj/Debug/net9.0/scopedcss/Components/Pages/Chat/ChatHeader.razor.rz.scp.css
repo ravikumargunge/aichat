@@ -1,0 +1,25 @@
+.chat-header-container[b-rszr99xsja] {
+    top: 0; 
+    padding: 1.5rem; 
+}
+
+.chat-header-controls[b-rszr99xsja] {
+    margin-bottom: 1.5rem; 
+}
+
+h1[b-rszr99xsja] {
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.new-chat-icon[b-rszr99xsja] {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: rgb(55, 65, 81);
+}
+
+@media (min-width: 768px) {
+    .chat-header-container[b-rszr99xsja] {
+        position: sticky;
+    }
+}
